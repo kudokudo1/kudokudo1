@@ -15,12 +15,12 @@
   <text x="22" y="73" class="label">QML</text>
   <text x="498" y="73" text-anchor="end" class="value">72.67%</text>
   <rect x="22" y="81" width="476" height="7" rx="3.5" fill="#3E174A"/>
-  <rect x="22" y="81" width="345.91" height="7" rx="3.5" fill="#55CFCA"/>
+  <rect x="22" y="81" width="345.90" height="7" rx="3.5" fill="#55CFCA"/>
 
   <text x="22" y="104" class="label">Python</text>
   <text x="498" y="104" text-anchor="end" class="value">22.30%</text>
   <rect x="22" y="112" width="476" height="7" rx="3.5" fill="#3E174A"/>
-  <rect x="22" y="112" width="106.16" height="7" rx="3.5" fill="#F2BE4E"/>
+  <rect x="22" y="112" width="106.17" height="7" rx="3.5" fill="#F2BE4E"/>
 
   <text x="22" y="135" class="label">JavaScript</text>
   <text x="498" y="135" text-anchor="end" class="value">3.51%</text>
