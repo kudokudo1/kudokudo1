@@ -13,24 +13,24 @@
   <text x="22" y="50" class="small">AUTO // PUBLIC NON-FORKED SNAPSHOT</text>
 
   <text x="22" y="73" class="label">QML</text>
-  <text x="498" y="73" text-anchor="end" class="value">72.60%</text>
+  <text x="498" y="73" text-anchor="end" class="value">72.53%</text>
   <rect x="22" y="81" width="476" height="7" rx="3.5" fill="#3E174A"/>
-  <rect x="22" y="81" width="345.58" height="7" rx="3.5" fill="#55CFCA"/>
+  <rect x="22" y="81" width="345.24" height="7" rx="3.5" fill="#55CFCA"/>
 
   <text x="22" y="104" class="label">Python</text>
-  <text x="498" y="104" text-anchor="end" class="value">22.32%</text>
+  <text x="498" y="104" text-anchor="end" class="value">22.33%</text>
   <rect x="22" y="112" width="476" height="7" rx="3.5" fill="#3E174A"/>
-  <rect x="22" y="112" width="106.26" height="7" rx="3.5" fill="#F2BE4E"/>
+  <rect x="22" y="112" width="106.29" height="7" rx="3.5" fill="#F2BE4E"/>
 
   <text x="22" y="135" class="label">JavaScript</text>
-  <text x="498" y="135" text-anchor="end" class="value">3.56%</text>
+  <text x="498" y="135" text-anchor="end" class="value">3.62%</text>
   <rect x="22" y="143" width="476" height="7" rx="3.5" fill="#3E174A"/>
-  <rect x="22" y="143" width="16.93" height="7" rx="3.5" fill="#C74EC7"/>
+  <rect x="22" y="143" width="17.25" height="7" rx="3.5" fill="#C74EC7"/>
 
   <text x="22" y="166" class="label">Slang</text>
   <text x="498" y="166" text-anchor="end" class="value">0.86%</text>
   <rect x="22" y="174" width="476" height="7" rx="3.5" fill="#3E174A"/>
-  <rect x="22" y="174" width="4.09" height="7" rx="3.5" fill="#5B5FD4"/>
+  <rect x="22" y="174" width="4.08" height="7" rx="3.5" fill="#5B5FD4"/>
 
   <text x="22" y="197" class="label">Other</text>
   <text x="498" y="197" text-anchor="end" class="value">0.66%</text>
