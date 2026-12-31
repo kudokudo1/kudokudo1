@@ -13,29 +13,29 @@
   <text x="22" y="50" class="small">AUTO // PUBLIC NON-FORKED SNAPSHOT</text>
 
   <text x="22" y="73" class="label">QML</text>
-  <text x="498" y="73" text-anchor="end" class="value">69.97%</text>
+  <text x="498" y="73" text-anchor="end" class="value">69.69%</text>
   <rect x="22" y="81" width="476" height="7" rx="3.5" fill="#3E174A"/>
-  <rect x="22" y="81" width="333.04" height="7" rx="3.5" fill="#55CFCA"/>
+  <rect x="22" y="81" width="331.71" height="7" rx="3.5" fill="#55CFCA"/>
 
   <text x="22" y="104" class="label">Python</text>
-  <text x="498" y="104" text-anchor="end" class="value">22.74%</text>
+  <text x="498" y="104" text-anchor="end" class="value">22.97%</text>
   <rect x="22" y="112" width="476" height="7" rx="3.5" fill="#3E174A"/>
-  <rect x="22" y="112" width="108.27" height="7" rx="3.5" fill="#F2BE4E"/>
+  <rect x="22" y="112" width="109.36" height="7" rx="3.5" fill="#F2BE4E"/>
 
   <text x="22" y="135" class="label">JavaScript</text>
-  <text x="498" y="135" text-anchor="end" class="value">4.12%</text>
+  <text x="498" y="135" text-anchor="end" class="value">4.20%</text>
   <rect x="22" y="143" width="476" height="7" rx="3.5" fill="#3E174A"/>
-  <rect x="22" y="143" width="19.60" height="7" rx="3.5" fill="#C74EC7"/>
+  <rect x="22" y="143" width="19.99" height="7" rx="3.5" fill="#C74EC7"/>
 
   <text x="22" y="166" class="label">C</text>
-  <text x="498" y="166" text-anchor="end" class="value">1.55%</text>
+  <text x="498" y="166" text-anchor="end" class="value">1.53%</text>
   <rect x="22" y="174" width="476" height="7" rx="3.5" fill="#3E174A"/>
-  <rect x="22" y="174" width="7.39" height="7" rx="3.5" fill="#5B5FD4"/>
+  <rect x="22" y="174" width="7.31" height="7" rx="3.5" fill="#5B5FD4"/>
 
   <text x="22" y="197" class="label">Other</text>
-  <text x="498" y="197" text-anchor="end" class="value">1.62%</text>
+  <text x="498" y="197" text-anchor="end" class="value">1.60%</text>
   <rect x="22" y="205" width="476" height="7" rx="3.5" fill="#3E174A"/>
-  <rect x="22" y="205" width="7.71" height="7" rx="3.5" fill="#D16041"/>
+  <rect x="22" y="205" width="7.64" height="7" rx="3.5" fill="#D16041"/>
 
   <text x="498" y="224" text-anchor="end" class="small">17 REPOS // 19 LANGUAGES</text>
 </svg>
